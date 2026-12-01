@@ -2,6 +2,13 @@
 
 SyntaxWear é uma vitrine de e-commerce de calçados, criada como aplicação frontend. O projeto apresenta a marca, permite explorar produtos por categoria e visualizar detalhes dos itens, além de oferecer telas de cadastro e login.
 
+
+**Demo:** [syntax-wear-app-rose.vercel.app](https://syntax-wear-app-rose.vercel.app)
+
+> **Status:** em desenvolvimento.
+
+![Prévia do SyntaxWear](docs/preview.png)
+
 > Os produtos são dados locais de demonstração. O carrinho fica salvo no `localStorage` do navegador. Não há backend para autenticação, cadastro de clientes ou finalização de pedidos. A consulta de CEP usa a API pública ViaCEP, e o valor de entrega é estimado por região.
 
 ## Funcionalidades
@@ -23,7 +30,7 @@ SyntaxWear é uma vitrine de e-commerce de calçados, criada como aplicação fr
 
 ## Requisitos
 
-- Node.js em uma versão compatível com Vite 8
+- Node.js 20.19 ou superior
 - npm
 
 ## Como executar
